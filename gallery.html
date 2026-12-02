@@ -78,6 +78,7 @@
         </div>
         <div class="section-jump" role="navigation" aria-label="Jump to a section">
             <a href="#animation">Animation</a>
+            <a href="#comics">Comics</a>
             <a href="#anime-girls">Software Anime Girls</a>
             <a href="#printing">3D Printing and Paint</a>
             <a href="#illustration">Digital Illustration</a>
@@ -88,8 +89,12 @@
 
     <main class="gallery-container">
 
+        <!-- Top row: Animation and Comics side by side as small tiles.
+             Click a tile to expand it. -->
+        <div class="featured-row">
+
         <!-- Animations Category -->
-        <section id="animation" class="category-section" style="--cols: 3">
+        <section id="animation" class="category-section">
             <h2>Animation</h2>
             <div class="art-grid">
                 <figure class="art-item">
@@ -139,6 +144,85 @@
                 </figure>
             </div>
         </section>
+
+        <!-- Comics Category -->
+        <!-- A comic is one tile. The cover is what shows in the grid; the
+             pages in the hidden list are what the reader flips through. -->
+        <section id="comics" class="category-section">
+            <h2>Comics</h2>
+            <div class="art-grid">
+                <!-- the id is a link straight into the reader: gallery.html#comic-nvidia -->
+                <figure class="art-item comic-item" id="comic-nvidia">
+                    <img class="comic-cover" src="images/gallery/comics/nvidia/cover.webp" width="800" height="1030"
+                        alt="Cover of the NVIDIA-chan x Jensen-sama comic: NVIDIA-chan gasps as Jensen-sama appears in a burst of light">
+                    <figcaption>
+                        <h3>NVIDIA-chan x Jensen-sama</h3>
+                        <p class="project-description">a 14 page meme comic i drew about NVIDIA-chan and her beloved
+                            Jensen-sama</p>
+                    </figcaption>
+                    <ol class="comic-pages" hidden>
+                        <li><img src="images/gallery/comics/nvidia/page-01.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-01.webp" width="1700" height="2188"
+                                alt="Jensen-sama, silver-haired in glasses and a black jacket, appears in a burst of light: &quot;Hey, NVIDIA-chan~&quot;. Green-haired NVIDIA-chan gasps: &quot;It can't be... Jensen-sama?&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-02.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-02.webp" width="1700" height="2188"
+                                alt="NVIDIA-chan runs across a cherry blossom background and leaps into Jensen-sama's arms, sobbing: &quot;I thought this would never happen. I thought you would never come back!&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-03.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-03.webp" width="1700" height="2188"
+                                alt="In a glitching, distorted panel, NVIDIA-chan says &quot;Jensen-sama, NVIDIA-chan missed you so much!!&quot; Caption: &quot;Flashback...&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-04.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-04.webp" width="1700" height="2188"
+                                alt="Caption: &quot;2 weeks ago...&quot; Jensen-sama: &quot;NVIDIA-chan, I have to go.&quot; NVIDIA-chan: &quot;W-what? You mean you're really leaving me—&quot; Over a close-up of Jensen-sama: &quot;Jensen-sama?&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-05.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-05.webp" width="1700" height="2188"
+                                alt="On a path at sunset, Jensen-sama looks down: &quot;NVIDIA-chan, listen. You know I really love you and my country.&quot; NVIDIA-chan: &quot;You also really love women.&quot; Jensen-sama: &quot;I did a bad thing.&quot; NVIDIA-chan: &quot;You did multiple bad things.&quot; Jensen-sama: &quot;...&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-06.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-06.webp" width="1700" height="2188"
+                                alt="Jensen-sama pats a teary NVIDIA-chan on the head: &quot;So you understand. I love you, but I need to leave.&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-07.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-07.webp" width="1700" height="2188"
+                                alt="Still patting her head while she trembles and pouts: &quot;So, stay good without me, okay?&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-08.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-08.webp" width="1700" height="2188"
+                                alt="NVIDIA-chan clings to Jensen-sama: &quot;No!! Nothing will be the same without you!!&quot; Then, wailing: &quot;How will I keep functioning without you, Jensen-sama?&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-09.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-09.webp" width="1700" height="2188"
+                                alt="An employee runs up waving her phone: &quot;Wait, wait a minute! I have news!&quot; Her phone shows the article &quot;'Bring Back THE Boss': Nvidia Employees Petition for Jensen Huang's Return&quot;. &quot;There might be some hope. Are you aware that thousands of employees want Jensen back?&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-10.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-10.webp" width="1700" height="2188"
+                                alt="Employee-chan: &quot;See? We all want Jensen-sama to stay with NVIDIA-chan ♡&quot; NVIDIA-chan: &quot;Wait... could this mean...&quot; Jensen-sama: &quot;Maybe, if enough employees petition—&quot; NVIDIA-chan: &quot;—you'll stay as CEO after all!&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-11.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-11.webp" width="1700" height="2188"
+                                alt="DING! Employee-chan: &quot;Looks like there's more breaking news.&quot; &quot;What does it say, Employee-chan?&quot; The phone reads: &quot;Breaking news: Jensen Huang confirmed to have done 6 or 7 other morally ambiguous things.&quot; &quot;Oh...&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-12.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-12.webp" width="1700" height="2188"
+                                alt="An awkward silent beat between NVIDIA-chan, Employee-chan and Jensen-sama. Then the two girls watch Jensen-sama float away into a beam of light above the NVIDIA headquarters."
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-13.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-13.webp" width="1700" height="2188"
+                                alt="Under a few redacted black bars, a close-up of NVIDIA-chan's face hidden by her hair: &quot;Honestly, you've been a bad girl, Jensen-sama...&quot;"
+                                loading="lazy"></li>
+                        <li><img src="images/gallery/comics/nvidia/page-14.webp"
+                                data-thumb="images/gallery/comics/nvidia/thumbs/page-14.webp" width="1700" height="2188"
+                                alt="NVIDIA-chan hugs Jensen-sama, crying: &quot;But... I want nobody but you, Jensen-sama.&quot; The two embrace in front of a stock chart line shooting upward."
+                                loading="lazy"></li>
+                    </ol>
+                </figure>
+            </div>
+        </section>
+
+        </div>
 
         <!--funny-->
         <section id="anime-girls" class="category-section" style="--cols: 3">
@@ -499,6 +583,12 @@
             <h3></h3>
             <p class="project-description"></p>
         </div>
+    </div>
+
+    <!-- Comic reader (gallery.js puts the open comic's pages in here) -->
+    <div class="comic-viewer" role="dialog" aria-modal="true" hidden>
+        <p class="comic-viewer-title"></p>
+        <button class="lightbox-close" aria-label="Close comic">&#10005;</button>
     </div>
 
     <!-- Footer -->

@@ -226,8 +226,10 @@ sub {
     background-image: url('public/images/c++.png');
 }
 
-#lang-blog-thumb {
-    background-image: url('public/images/html2.png');
+#nvidia-comic-thumb {
+    background-image: url('/images/gallery/comics/nvidia/cover.webp');
+    /* the page is portrait and the card is wide; keep NVIDIA-chan's face */
+    background-position: center 22%;
 }
 
 #pbrt-log-thumb {
@@ -793,10 +795,6 @@ z #Shaders .project-bar-bg {
     }
 
     #graphics-log-thumb {
-        background-position: center;
-    }
-
-    #lang-blog-thumb {
         background-position: center;
     }
 
